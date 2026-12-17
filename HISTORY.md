@@ -1,5 +1,9 @@
 ## Change Log
 
+#### [v3.3.0](https://github.com/aplazame/magento2/tree/v3.3.0) (2026-12-17)
+
+* [ADD] Open fee widget option.
+
 #### [v3.2.1](https://github.com/aplazame/magento2/tree/v3.2.1) (2025-10-06)
 
 * [ADD] Widget country option translation.
